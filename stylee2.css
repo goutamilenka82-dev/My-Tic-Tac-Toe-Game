@@ -1,0 +1,15 @@
+/* div {
+height: 100px;
+width: 100px;
+background-color: chocolate;
+color: black;
+border: 1px solid blueviolet;
+} */
+ .dark {
+    background-color: black;
+    color: white;
+ }
+ .light {
+  background-color: white;
+  color: black;  
+ }
